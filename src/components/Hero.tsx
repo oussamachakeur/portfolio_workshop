@@ -1,7 +1,7 @@
 import { Download, Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "./ui/button";
-import heroImage from "@/assets/hero-bg.jpg";
-import profileImage from "@/assets/profile-placeholder.jpg";
+import heroImage from "@/assets/hero.jpg";
+import profileImage from "@/assets/profile.jpg";
 
 const Hero = () => {
   return (
@@ -35,10 +35,10 @@ const Hero = () => {
           {/* Text Content */}
           <div className="text-center md:text-left max-w-2xl slide-up">
             <h1 className="text-5xl md:text-7xl font-bold mb-4">
-              Your <span className="text-gradient">Name Here</span>
+              Moammed <span className="text-gradient">walid</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground mb-2">
-              Data Science Enthusiast
+              AI and Data Engineering Enthusiast
             </p>
             <p className="text-lg text-muted-foreground mb-8">
               Final-year Computer Science student specializing in Python
@@ -47,20 +47,34 @@ const Hero = () => {
 
             {/* CTA Buttons */}
             <div className="flex flex-wrap gap-4 justify-center md:justify-start mb-8">
-              <Button className="bg-primary text-primary-foreground hover:bg-primary/90 glow">
-                <Download className="mr-2 h-5 w-5" />
-                Download CV
+              
+              <Button
+                asChild
+                className="bg-primary text-primary-foreground hover:bg-primary/90 glow"
+              >
+                <a href="/resume.pdf" download="Chakeur_Resume.pdf">
+                  <Download className="mr-2 h-5 w-5" />
+                  Download CV
+                </a>
               </Button>
-              <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">
-                <Mail className="mr-2 h-5 w-5" />
-                Contact Me
+
+              <Button
+                  asChild
+                  variant="outline"
+                  className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
+                >
+                  <a href="mailto:yourname@example.com?subject=Portfolio Contact&body=Hi Chakeur, I saw your portfolio and...">
+                    <Mail className="mr-2 h-5 w-5" />
+                    Contact Me
+                  </a>
               </Button>
             </div>
+
 
             {/* Social Links */}
             <div className="flex gap-4 justify-center md:justify-start">
               <a
-                href="https://github.com/yourusername"
+                href="https://github.com/oussamachakeur"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-foreground hover:text-primary transition-colors duration-300"
@@ -68,7 +82,7 @@ const Hero = () => {
                 <Github className="h-6 w-6" />
               </a>
               <a
-                href="https://linkedin.com/in/yourusername"
+                href="https://linkedin.com/in/oussama-chakeur"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-foreground hover:text-primary transition-colors duration-300"
@@ -76,7 +90,7 @@ const Hero = () => {
                 <Linkedin className="h-6 w-6" />
               </a>
               <a
-                href="mailto:your.email@example.com"
+                href="mailto:chakeuroussama@gmail.com"
                 className="text-foreground hover:text-primary transition-colors duration-300"
               >
                 <Mail className="h-6 w-6" />

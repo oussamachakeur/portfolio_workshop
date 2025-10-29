@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="text-center">
           <p className="text-muted-foreground flex items-center justify-center gap-2 mb-2">
             Designed & Built with <Heart className="h-4 w-4 text-primary fill-primary" /> by{" "}
-            <span className="text-foreground font-semibold">Your Name</span>
+            <span className="text-foreground font-semibold">TechNexus</span>
           </p>
           <p className="text-sm text-muted-foreground">
             © {currentYear} All rights reserved.

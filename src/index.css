@@ -17,7 +17,8 @@ All colors MUST be HSL.
     --popover: 0 0% 10%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 48 100% 50%;
+    /* --primary: 48 100% 50%; */
+    --primary: 217 90% 60%;
     --primary-foreground: 0 0% 6%;
 
     --secondary: 0 0% 15%;
@@ -29,20 +30,30 @@ All colors MUST be HSL.
     --accent: 48 100% 50%;
     --accent-foreground: 0 0% 6%;
 
-    --destructive: 0 84.2% 60.2%;
+    /* --destructive: 0 84.2% 60.2%; */
+    --accent: 217 90% 60%;
+
     --destructive-foreground: 0 0% 98%;
 
     --border: 0 0% 20%;
     --input: 0 0% 20%;
-    --ring: 48 100% 50%;
+    /* --ring: 48 100% 50%; */
+    --ring: 217 90% 60%;
+
 
     --radius: 0.75rem;
 
     /* Custom design tokens */
     --gradient-hero: linear-gradient(135deg, hsl(48 100% 50% / 0.1), hsl(0 0% 6%));
     --gradient-card: linear-gradient(180deg, hsl(0 0% 12%), hsl(0 0% 8%));
-    --shadow-glow: 0 0 40px hsl(48 100% 50% / 0.15);
+    /* --shadow-glow: 0 0 40px hsl(48 100% 50% / 0.15); */
+    --shadow-glow: 0 0 40px hsl(217 90% 60% / 0.15);
+    --gradient-hero: linear-gradient(135deg, hsl(217 90% 60% / 0.1), hsl(0 0% 6%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 12%), hsl(0 0% 8%));
+
+
     --shadow-card: 0 10px 30px hsl(0 0% 0% / 0.5);
+    
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 }
@@ -93,12 +104,19 @@ All colors MUST be HSL.
     }
   }
 
-  .text-gradient {
+  /* .text-gradient {
     background: linear-gradient(135deg, hsl(48 100% 50%), hsl(48 100% 70%));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
-  }
+  } */
+
+  .text-gradient {
+  background: linear-gradient(135deg, hsl(217 90% 60%), hsl(217 90% 70%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
 
   .glow {
     box-shadow: var(--shadow-glow);

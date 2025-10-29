@@ -10,7 +10,7 @@ const Projects = () => {
       title: "Python Game Project",
       description: "An interactive game built with Python featuring engaging gameplay mechanics, score tracking, and dynamic user interactions. Demonstrates OOP principles and game development fundamentals.",
       image: gameImage,
-      tags: ["Python", "Pygame", "OOP"],
+      tags: ["Python", "Pygame", "OOP","loops"],
       github: "https://github.com/yourusername/project1",
       demo: "#"
     },

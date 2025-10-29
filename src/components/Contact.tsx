@@ -6,19 +6,19 @@ const Contact = () => {
     {
       icon: <Mail className="h-6 w-6" />,
       label: "Email",
-      value: "your.email@example.com",
-      link: "mailto:your.email@example.com"
+      value: "chakeur@gmail.com",
+      link: "mailto:chakeur@example.com"
     },
     {
       icon: <Phone className="h-6 w-6" />,
       label: "Phone",
-      value: "+1 (555) 123-4567",
-      link: "tel:+15551234567"
+      value: "+60 172246462",
+      link: "tel:+60172246462"
     },
     {
       icon: <MapPin className="h-6 w-6" />,
       label: "Location",
-      value: "Your City, Country",
+      value: "alor setar Kedah, Malaysia",
       link: null
     }
   ];
@@ -27,14 +27,14 @@ const Contact = () => {
     {
       icon: <Github className="h-8 w-8" />,
       name: "GitHub",
-      url: "https://github.com/yourusername",
-      username: "@yourusername"
+      url: "https://github.com/oussamachakeur",
+      username: "@oussamachakeur"
     },
     {
       icon: <Linkedin className="h-8 w-8" />,
       name: "LinkedIn",
-      url: "https://linkedin.com/in/yourusername",
-      username: "Your Name"
+      url: "https://linkedin.com/in/chakeur-oussama",
+      username: "oussama chakeur"
     }
   ];
 
@@ -88,10 +88,15 @@ const Contact = () => {
                 </div>
 
                 {/* CV Download */}
-                <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90 glow">
+                <Button
+                asChild
+                className="bg-primary text-primary-foreground hover:bg-primary/90 glow"
+              >
+                <a href="/resume.pdf" download="Chakeur_Resume.pdf">
                   <Download className="mr-2 h-5 w-5" />
-                  Download Resume
-                </Button>
+                  Download CV
+                </a>
+              </Button>
               </div>
             </div>
 
@@ -132,15 +137,15 @@ const Contact = () => {
                     Interested in working together or have a question?
                   </p>
                   <Button
-                    variant="outline"
-                    className="w-full border-primary text-primary hover:bg-primary hover:text-primary-foreground"
-                    asChild
-                  >
-                    <a href="mailto:your.email@example.com">
-                      <Mail className="mr-2 h-5 w-5" />
-                      Send Me an Email
-                    </a>
-                  </Button>
+                  asChild
+                  variant="outline"
+                  className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
+                >
+                  <a href="mailto:yourname@example.com?subject=Portfolio Contact&body=Hi Chakeur, I saw your portfolio and...">
+                    <Mail className="mr-2 h-5 w-5" />
+                    Contact Me
+                  </a>
+              </Button>
                 </div>
               </div>
             </div>
